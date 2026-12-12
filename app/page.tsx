@@ -8,9 +8,11 @@ import {
   SpotifyTrackThumb,
   XLogo,
 } from "@/components/icons";
+import { EarlyBuildsSection } from "@/components/sections/EarlyBuildsSection";
 import { ExperimentsSection } from "@/components/sections/ExperimentsSection";
 import { MainQuestsSection } from "@/components/sections/MainQuestsSection";
 import { ProductionWorkSection } from "@/components/sections/ProductionWorkSection";
+import { SmallBuildsSection } from "@/components/sections/SmallBuildsSection";
 import { SocialLinksSection } from "@/components/sections/SocialLinksSection";
 import { DATA } from "@/config/data";
 import { CurrentTime } from "@/components/current-time";
@@ -35,9 +37,9 @@ export default function Home() {
               data-analytics-properties='{"section":"header","element":"profile_picture"}'
             >
               <img
-                src="https://i.ibb.co/xKZ6pZ0M/Whats-App-Image-2026-03-15-at-1-53-23-PM-1.jpg"
+                src="/Om.jpeg"
                 alt="Om Profile"
-                className="border-3 h-[70px] w-[100px] rounded-sm border-dashed border-[#e9ecef] object-cover object-top"
+                className="border-3 h-[70px] w-auto rounded-sm border-dashed border-[#e9ecef] object-contain"
                 loading="eager"
               />
             </button>
@@ -292,6 +294,8 @@ export default function Home() {
           <BlogsSection />
           <ExperimentsSection />
           <ProductionWorkSection />
+          <EarlyBuildsSection />
+          <SmallBuildsSection />
           <MainQuestsSection />
           <SocialLinksSection />
         </main>
