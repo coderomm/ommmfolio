@@ -125,7 +125,7 @@ export const DATA: PortfolioData = {
   dob: "June 20, 2001",
   location: "Rajasthan (Bhilwara), India",
   locationLink: "https://maps.app.goo.gl/h4VcJSQs25pVTiYK6",
-  avatarUrl: "/om.png",
+  avatarUrl: "/Om.jpeg",
   skills: [
     "Om Sharma",
     "Shopify developer",
@@ -183,12 +183,12 @@ export const DATA: PortfolioData = {
     },
     collabydraw: {
       title: "Collabydraw",
-      href: "https://collabydraw.xyz",
+      href: "https://collabydraw.omsharma.tech",
       iconImage: CollabydrawIcon,
     },
     superGitSight: {
       title: "SuperGitSight",
-      href: "https://supergitsight.xyz",
+      href: "https://supergitsight.omsharma.tech",
       iconImage: SuperGitSightIcon,
     },
   },
@@ -260,14 +260,14 @@ export const DATA: PortfolioData = {
       status: "archived",
       periodLabel: "2026",
       technologies: ["Next.js", "GraphQL", "Redis", "Prisma"],
-      primaryUrl: "https://supergitsight.xyz",
+      primaryUrl: "https://supergitsight.omsharma.tech",
       logo: {
         kind: "image",
         src: SuperGitSightIcon,
         alt: "SuperGitSight icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://supergitsight.xyz", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://supergitsight.omsharma.tech", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -352,14 +352,14 @@ export const DATA: PortfolioData = {
       status: "archived",
       periodLabel: "Feb 2025",
       technologies: ["Next.js", "WebSocket", "Canvas", "RoughJs", "Perfect-freehand", "E2EE"],
-      primaryUrl: "https://collabydraw.xyz",
+      primaryUrl: "https://collabydraw.omsharma.tech",
       logo: {
         kind: "image",
         src: CollabydrawIcon,
         alt: "Collabydraw icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://collabydraw.xyz", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://collabydraw.omsharma.tech", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -378,14 +378,14 @@ export const DATA: PortfolioData = {
       status: "active",
       periodLabel: "Dec 2025",
       technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-      primaryUrl: "https://linkedin-ai-formatter.omsharma.xyz",
+      primaryUrl: "https://vyral.omsharma.tech",
       logo: {
         kind: "preset",
         name: "linkedin",
         alt: "AI Formatter for LinkedIn icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://linkedin-ai-formatter.omsharma.xyz", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://vyral.omsharma.tech", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -403,14 +403,14 @@ export const DATA: PortfolioData = {
       status: "archived",
       periodLabel: "May 2025",
       technologies: ["Next.js", "Redux", "Tailwind CSS"],
-      primaryUrl: "https://enhancecv.omsharma.xyz/",
+      primaryUrl: "https://enhancecv.omsharma.tech/",
       logo: {
         kind: "image",
         src: EnhanceCvIcon,
         alt: "Enhance CV icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://enhancecv.omsharma.xyz/", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://enhancecv.omsharma.tech/", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -435,14 +435,14 @@ export const DATA: PortfolioData = {
         "Shadcn",
         "Aceternity UI",
       ],
-      primaryUrl: "https://ai-imaginate.vercel.app/",
+      primaryUrl: "https://imaginate-ai.omsharma.tech/",
       logo: {
         kind: "preset",
         name: "sparkles",
         alt: "Imaginate AI icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://ai-imaginate.vercel.app/", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://imaginate-ai.omsharma.tech/", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -471,14 +471,14 @@ export const DATA: PortfolioData = {
         "YT Data API",
         "Google O-Auth",
       ],
-      primaryUrl: "https://youlayer.omsharma.xyz/",
+      primaryUrl: "https://youlayer.omsharma.tech/",
       logo: {
         kind: "image",
         src: YouLayerIcon,
         alt: "YouLayer icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://youlayer.omsharma.xyz/", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://youlayer.omsharma.tech/", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -508,14 +508,14 @@ export const DATA: PortfolioData = {
         "WS",
         "Solana SPL Token",
       ],
-      primaryUrl: "https://xolana.vercel.app/",
+      primaryUrl: "https://xolana.omsharma.tech/",
       logo: {
         kind: "image",
         src: XolanaIcon,
         alt: "Xolana icon",
       },
       links: [
-        { kind: "live", label: "Live", url: "https://xolana.vercel.app/", iconKey: "globe" },
+        { kind: "live", label: "Live", url: "https://xolana.omsharma.tech/", iconKey: "globe" },
         {
           kind: "repo",
           label: "Codebase",
@@ -552,10 +552,27 @@ export const DATA: PortfolioData = {
       video: { provider: "youtube", id: "0HC0gh9xMgU" },
     },
     {
+      id: "towny",
+      title: "Towny",
+      summary:
+        "Attempt at building a Gather Town-style virtual space - 2D avatars moving around a shared map with proximity-based video/voice.",
+      status: "active",
+      periodLabel: "2025",
+      technologies: ["Next.js", "WebSocket", "Canvas", "WebRTC"],
+      primaryUrl: "https://towny.omsharma.tech/",
+      logo: {
+        kind: "preset",
+        name: "sparkles",
+        alt: "Towny icon",
+      },
+      links: [{ kind: "live", label: "Live", url: "https://towny.omsharma.tech/", iconKey: "globe" }],
+      previewImage: "/opengraph-image.png",
+    },
+    {
       id: "dukaan-dashboard-clone",
       title: "Dukaan Clone",
       summary:
-        "Pixel-perfect clone of Dukaan’s merchant dashboard built for a technical challenge. Interviewed with the CTO of Dukaan after completing this open assignment on X.",
+        "Pixel-perfect clone of Dukaan's merchant dashboard, built after seeing Subhash Chandra's public build challenge on X. Shared it in a reply, got a response from Subhash himself, and landed a 1:1 call with him. Didn't convert into anything formal, but one of the best learning experiences from an open assignment.",
       status: "archived",
       periodLabel: "Jun 18, 2024",
       technologies: ["React JS", "Recoil", "Tailwind CSS"],

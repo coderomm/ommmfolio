@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { DATA } from "@/config/data";
 
-export const siteUrl = "https://omsharma.xyz";
+export const siteUrl = "https://www.omsharma.tech";
 const ogImage = "/opengraph-image.png";
 const googleSiteVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
 

@@ -42,7 +42,7 @@ type SocialPlatform = {
 const SOCIAL_LINKS: SocialPlatform[] = [
   {
     name: "Shopify Developer Agency",
-    href: "https://shopify.omsharma.xyz/",
+    href: "https://shopify1.omsharma.tech/",
     hoverBorderClass: "hover:border-[#7ab55c]",
     icon: {
       kind: "image",

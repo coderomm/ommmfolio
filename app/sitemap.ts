@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://www.omsharma.xyz";
+const siteUrl = "https://www.omsharma.tech";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
